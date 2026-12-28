@@ -68,6 +68,8 @@ int main(void)
 
   TIM_HandleTypeDef timer = {0};
 
+  SPI_HandleTypeDef spi = {0};
+
   UART_HandleTypeDef huart = {0};
   
   ADC_HandleTypeDef adc = {0}; 

@@ -36,6 +36,7 @@ BUILD_DIR = build
 ######################################
 # C/C++ sources
 C_SOURCES = \
+Core/Src/main.c \
 Core/Src/stm32f4xx_it.c \
 Core/Src/stm32f4xx_hal_msp.c \
 Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c \
@@ -64,11 +65,10 @@ app_drivers/gpio/gpio.c \
 app_drivers/uart/uart.c \
 app_drivers/lcd_screen/lcd_screen.c \
 app_drivers/timer/timer.c \
-app_drivers/spi/spi.c
+app_drivers/spi/spi.c \
+app_drivers/nrf24l01/nrf24l01.c 
 
 CPP_SOURCES = \
-Core/Src/main.cpp \
-app_drivers/nrf24l01/nrf24l01.cpp 
 
 # ASM sources
 ASM_SOURCES =  \

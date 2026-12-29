@@ -118,6 +118,8 @@ int main(void)
   
   timer4_init(&timer);
 
+  i2c_init(&hi2c);
+
 
   /* USER CODE END 2 */
 

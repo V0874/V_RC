@@ -21,14 +21,9 @@
  void i2c_init(I2C_HandleTypeDef *hi2c){
     hi2c->Instance = I2C1;
 
-    hi2c->Init.ClockSpeed = 0;
-    hi2c->Init.DutyCycle = 0;
-    hi2c->Init.OwnAddress1 = 0;
-    hi2c->Init.AddressingMode = 0;
-    hi2c->Init.DualAddressMode = 0;
-    hi2c->Init.OwnAddress2 = 0;
-    hi2c->Init.GeneralCallMode = 0;
-    hi2c->Init.NoStretchMode = 0;
+    hi2c->Init.ClockSpeed = 400000;
+    hi2c->Init.DutyCycle = I2C_DUTYCYCLE_2;
+    hi2c->Init.AddressingMode = I2C_ADDRESSINGMODE_7BIT;
 
     HAL_I2C_Init(hi2c);
  }

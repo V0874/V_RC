@@ -70,8 +70,6 @@ int main(void)
 
   TIM_HandleTypeDef timer = {0};
 
-  SPI_HandleTypeDef spi = {0};
-
   UART_HandleTypeDef huart = {0};
   
   ADC_HandleTypeDef adc = {0}; 
@@ -119,7 +117,6 @@ int main(void)
   timer4_init(&timer);
 
   i2c_init(&hi2c);
-
 
   /* USER CODE END 2 */
 

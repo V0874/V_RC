@@ -56,6 +56,7 @@ Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c \
 Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c \
 Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c \
 Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c \
+Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c \
 Core/Src/system_stm32f4xx.c \
 Core/Src/sysmem.c \
 Core/Src/syscalls.c \
@@ -63,10 +64,10 @@ app_drivers/adc/adc.c \
 app_drivers/common_funcs/common_funcs.c \
 app_drivers/gpio/gpio.c \
 app_drivers/uart/uart.c \
-app_drivers/lcd_screen/lcd_screen.c \
 app_drivers/timer/timer.c \
 app_drivers/spi/spi.c \
-app_drivers/nrf24l01/nrf24l01.c 
+app_drivers/nrf24l01/nrf24l01.c \
+app_drivers/i2c/i2c.c
 
 CPP_SOURCES = \
 
@@ -131,7 +132,8 @@ C_INCLUDES = \
 -Iapp_drivers/lcd_screen \
 -Iapp_drivers/timer \
 -Iapp_drivers/nrf24l01 \
--Iapp_drivers/spi 
+-Iapp_drivers/spi \
+-Iapp_drivers/i2c
 
 CFLAGS   = $(MCU) $(C_DEFS) $(C_INCLUDES) $(OPT) -Wall -fdata-sections -ffunction-sections
 CXXFLAGS = $(MCU) $(C_DEFS) $(C_INCLUDES) $(OPT) -Wall -fdata-sections -ffunction-sections -fno-exceptions -fno-rtti

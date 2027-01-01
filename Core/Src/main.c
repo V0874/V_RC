@@ -118,6 +118,16 @@ int main(void)
 
   i2c_init(&hi2c);
 
+uint8_t font[4] = {
+0x00, 0xAF, 0x8D, 0x14
+};
+
+HAL_Delay(100);
+    
+HAL_I2C_Master_Transmit (&hi2c, 0x78, font, 4, 1000);
+
+
+
   /* USER CODE END 2 */
 
   /* Infinite loop */

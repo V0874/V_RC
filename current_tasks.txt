@@ -1,0 +1,20 @@
+[x] 4440 Oled has pull up resistors internally, so no need to worry as per the data sheet says that you need to handle the pull up resistors.
+
+[x] i2c is properly initialized, we need to see if we can get communication from the host by inspecting with our LA
+
+[x] after checking that communication is acknowledged, we need to try to connect to our oled display over i2c
+   
+   -  - we were able to get the display on. even though there is garbled data we confirmed that we get i2c transmission and we can continue to plan the driver;
+
+[x] we need to figure out a small command table; writing to the oled requires a selected slave address, as well as a read or write bit to draw to the screen
+
+[] next we need to continue to flesh out our driver with a clean interface as I think it's good practice for the future;
+   - we technically could just hodge podge things together and get them working, but I would prefer that it's clean, readable, and decoupled;
+   - the reason for this is because we might want to drop in a different screen later, and our interface that we write would not care what screen it talks to theoretically
+
+
+[] after we figure out how to draw to the screen, we have a bitmap already prepared that we can use for testing
+
+[] once we can draw to the screen, we need to either make a simple bitmap font, or pull one from somewhere else
+
+[] once we have a bitmap font, then we can set up our interface to look through the dictionary for each character that it draws to the screen

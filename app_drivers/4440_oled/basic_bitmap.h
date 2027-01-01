@@ -1,5 +1,5 @@
 #include <stdint.h>
 
-const uint8_t font[5]{
+const uint8_t font[5] = {
 0xFF, 0x01, 0x01, 0x01, 0xFF
 };
